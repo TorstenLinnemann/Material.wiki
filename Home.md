@@ -4,7 +4,7 @@
 ## Prüfungen in 
 ## Algebra
 * Kantonsschule Solothurn; Gymnasium Oberwil
-* Fachmittelschule Oberwil
+* [Fachmittelschule Oberwil](https://github.com/TorstenLinnemann/Material/tree/master/algebra)
 
 ## Geometrie
 * Kantonsschule Solothurn; Gymnasium Oberwil
